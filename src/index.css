@@ -1,0 +1,233 @@
+@font-face {
+  font-family: 'AdihausDIN';
+  src: url('/src/assets/fonts/AdihausDIN-CnBold.ttf') format('truetype');
+  font-weight: 700;
+  font-stretch: condensed;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AdihausDIN';
+  src: url('/src/assets/fonts/AdihausDIN-CnMedium.ttf') format('truetype');
+  font-weight: 500;
+  font-stretch: condensed;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AdihausDIN';
+  src: url('/src/assets/fonts/AdihausDIN-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-stretch: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AdihausDIN';
+  src: url('/src/assets/fonts/AdihausDIN-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-stretch: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import 'tailwindcss';
+
+:root {
+  --font-display: 'AdihausDIN', 'Oswald', sans-serif;
+  --font-body: 'AdihausDIN', 'DM Sans', sans-serif;
+  --font-display-weight: 700;
+  --font-display-stretch: condensed;
+  --gb-navy: #0a1628;
+  --gb-red: #c8102e;
+  --gb-white: #ffffff;
+  --gb-light: #f4f5f7;
+  --gb-mid: #e2e5ea;
+  --gb-slate: #4a5568;
+  --gb-gold: #b8972a;
+  --gb-success: #1f9d55;
+  --gb-amber: #d69e2e;
+  --gb-blue: #2b6cb0;
+  --gb-danger: #e53e3e;
+  --shadow-soft: 0 24px 60px rgba(10, 22, 40, 0.12);
+  --shadow-strong: 0 32px 80px rgba(10, 22, 40, 0.22);
+  color: var(--gb-navy);
+  background: var(--gb-light);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark {
+  color: var(--gb-white);
+  background: var(--gb-navy);
+}
+
+@theme inline {
+  --color-gb-navy: var(--gb-navy);
+  --color-gb-red: var(--gb-red);
+  --color-gb-white: var(--gb-white);
+  --color-gb-light: var(--gb-light);
+  --color-gb-mid: var(--gb-mid);
+  --color-gb-slate: var(--gb-slate);
+  --color-gb-gold: var(--gb-gold);
+  --color-gb-success: var(--gb-success);
+  --color-gb-amber: var(--gb-amber);
+  --color-gb-blue: var(--gb-blue);
+  --color-gb-danger: var(--gb-danger);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(200, 16, 46, 0.08), transparent 24%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(244, 245, 247, 1));
+}
+
+html.dark body {
+  background:
+    radial-gradient(circle at top right, rgba(200, 16, 46, 0.18), transparent 20%),
+    linear-gradient(180deg, #091220, #0a1628);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: var(--font-display-weight);
+  font-stretch: var(--font-display-stretch);
+}
+
+.font-body {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+.font-body-strong {
+  font-family: var(--font-body);
+  font-weight: 700;
+}
+
+.card-surface {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(226, 229, 234, 0.95);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(12px);
+}
+
+.dark .card-surface {
+  background: rgba(15, 31, 56, 0.92);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(10, 22, 40, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 22, 40, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fade-up 0.9s ease forwards;
+}
+
+.pulse-badge {
+  animation: pulse-badge 1.8s ease-in-out infinite;
+}
+
+.slide-shell {
+  animation: slide-shell 0.38s ease;
+}
+
+.progress-animate {
+  transition: width 0.45s ease;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-shell {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse-badge {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(184, 151, 42, 0.35);
+  }
+
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 12px rgba(184, 151, 42, 0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: currentColor;
+  animation: spin 0.8s linear infinite;
+}

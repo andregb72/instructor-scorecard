@@ -1,0 +1,302 @@
+export const introFields = [
+  { id: 'candidate_name', label: 'Nome completo', type: 'text', required: true },
+  { id: 'candidate_email', label: 'Email', type: 'email', required: true },
+]
+
+export const sections = [
+  {
+    id: 1,
+    key: 's1',
+    title: 'Credenciais Técnicas GB',
+    description: 'Seu histórico técnico e sua caminhada dentro da Gracie Barra moldam sua base de candidatura.',
+    maxPoints: 25,
+    icon: 'belt',
+    questions: [
+      {
+        id: 'Q1_belt',
+        type: 'single',
+        label: 'Qual é a sua faixa atual?',
+        options: [
+          { value: 'white', label: 'Faixa branca', points: 0 },
+          { value: 'blue', label: 'Faixa azul', points: 3 },
+          { value: 'purple', label: 'Faixa roxa', points: 5 },
+          { value: 'brown', label: 'Faixa marrom', points: 8 },
+          { value: 'black', label: 'Faixa preta', points: 10 },
+        ],
+      },
+      {
+        id: 'Q2_experience',
+        type: 'single',
+        label: 'Há quanto tempo você ensina BJJ regularmente?',
+        options: [
+          { value: 'never', label: 'Ainda não ensinei', points: 0 },
+          { value: 'under1', label: 'Menos de 1 ano', points: 2 },
+          { value: 'one_two', label: 'Entre 1 e 2 anos', points: 4 },
+          { value: 'three_five', label: 'Entre 3 e 5 anos', points: 7 },
+          { value: 'over5', label: 'Mais de 5 anos', points: 10 },
+        ],
+      },
+      {
+        id: 'Q3_affiliation',
+        type: 'single',
+        label: 'Qual é sua relação atual com a Gracie Barra?',
+        options: [
+          { value: 'none', label: 'Sem filiação GB ativa', points: 0 },
+          { value: 'student', label: 'Aluno GB', points: 2 },
+          { value: 'instructor', label: 'Instrutor GB', points: 4 },
+          { value: 'school_owner', label: 'Responsável por escola GB', points: 5 },
+        ],
+      },
+      {
+        id: 'Q4_icp',
+        type: 'single',
+        label: 'Qual é seu status no ICP da GB?',
+        options: [
+          { value: 'no', label: 'Ainda não comecei', points: 0 },
+          { value: 'in_progress', label: 'Em andamento', points: 2 },
+          { value: 'yes_l1', label: 'Concluí o nível 1', points: 3 },
+          { value: 'yes_l2', label: 'Concluí o nível 2', points: 4 },
+          { value: 'yes_l3', label: 'Concluí o nível 3', points: 5 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 2,
+    key: 's2',
+    title: 'Inglês e Comunicação',
+    description: 'Capacidade de ensinar, orientar e se comunicar com clareza no ambiente australiano.',
+    maxPoints: 20,
+    icon: 'speech',
+    questions: [
+      {
+        id: 'Q5_english_level',
+        type: 'single',
+        label: 'Como você avalia seu inglês conversacional hoje?',
+        options: [
+          { value: 'none', label: 'Muito limitado', points: 0 },
+          { value: 'basic', label: 'Básico', points: 3 },
+          { value: 'conversational', label: 'Conversacional', points: 7 },
+          { value: 'fluent', label: 'Fluente', points: 10 },
+        ],
+      },
+      {
+        id: 'Q6_teach_english',
+        type: 'single',
+        label: 'Você consegue dar uma aula completa em inglês?',
+        options: [
+          { value: 'no', label: 'Ainda não', points: 0 },
+          { value: 'partial', label: 'Só parcialmente', points: 3 },
+          { value: 'yes_effort', label: 'Sim, com esforço', points: 6 },
+          { value: 'yes_natural', label: 'Sim, com naturalidade', points: 10 },
+        ],
+      },
+      {
+        id: 'Q7_communication_pref',
+        type: 'single',
+        label: 'No ambiente profissional, qual é sua preferência de comunicação?',
+        options: [
+          { value: 'portuguese_only', label: 'Apenas português', points: 0 },
+          { value: 'prefer_pt', label: 'Prefiro português', points: 2 },
+          { value: 'indifferent', label: 'Sou indiferente', points: 5 },
+          { value: 'prefer_en', label: 'Prefiro inglês', points: 5 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 3,
+    key: 's3',
+    title: 'Visto e Realocação',
+    description: 'Disponibilidade prática para chegar, se documentar e se adaptar a diferentes cidades da Austrália.',
+    maxPoints: 20,
+    icon: 'travel',
+    questions: [
+      {
+        id: 'Q8_visa',
+        type: 'single',
+        label: 'Como está sua situação de visto?',
+        options: [
+          { value: 'no_idea', label: 'Ainda não sei por onde começar', points: 0 },
+          { value: 'researching', label: 'Estou pesquisando opções', points: 3 },
+          { value: 'student_wh', label: 'Tenho caminho via estudante ou Working Holiday', points: 6 },
+          { value: 'work_visa', label: 'Tenho caminho viável para visto de trabalho', points: 10 },
+          { value: 'already_au', label: 'Já estou legalmente na Austrália', points: 10 },
+        ],
+      },
+      {
+        id: 'Q9_timeline',
+        type: 'single',
+        label: 'Em quanto tempo você conseguiria chegar à Austrália?',
+        options: [
+          { value: 'cannot_12m', label: 'Não consigo em 12 meses', points: 0 },
+          { value: 'six_twelve', label: 'Entre 6 e 12 meses', points: 3 },
+          { value: 'three_six', label: 'Entre 3 e 6 meses', points: 6 },
+          { value: 'one_three', label: 'Entre 1 e 3 meses', points: 8 },
+          { value: 'already_au', label: 'Já estou no país', points: 10 },
+        ],
+      },
+      {
+        id: 'Q10_geo_flex',
+        type: 'single',
+        label: 'Qual é sua flexibilidade geográfica?',
+        options: [
+          { value: 'no_flex', label: 'Quero apenas uma cidade específica', points: 0 },
+          { value: 'some_flex', label: 'Tenho alguma flexibilidade', points: 2 },
+          { value: 'two_three_cities', label: 'Aceito 2 ou 3 cidades', points: 4 },
+          { value: 'any_state', label: 'Considero qualquer estado', points: 5 },
+        ],
+      },
+      {
+        id: 'Q11_docs',
+        type: 'single',
+        label: 'Quão preparada está sua documentação?',
+        options: [
+          { value: 'none', label: 'Nada preparado', points: 0 },
+          { value: 'passport_only', label: 'Só passaporte', points: 1 },
+          { value: 'passport_cv', label: 'Passaporte + currículo', points: 3 },
+          { value: 'full_package', label: 'Pacote completo pronto', points: 5 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 4,
+    key: 's4',
+    title: 'Versatilidade de Funções',
+    description: 'Academias fortes valorizam instrutores que contribuem dentro e fora do tatame.',
+    maxPoints: 15,
+    icon: 'roles',
+    questions: [
+      {
+        id: 'Q12_kids',
+        type: 'single',
+        label: 'Como você atua em aulas infantis?',
+        options: [
+          { value: 'never', label: 'Nunca atuei', points: 0 },
+          { value: 'with_help', label: 'Atuo com apoio', points: 1 },
+          { value: 'do_well', label: 'Desempenho bem', points: 2 },
+          { value: 'excellent', label: 'É um dos meus pontos fortes', points: 3 },
+        ],
+      },
+      {
+        id: 'Q13_beginners',
+        type: 'single',
+        label: 'Como você conduz aulas para iniciantes adultos?',
+        options: [
+          { value: 'never', label: 'Nunca atuei', points: 0 },
+          { value: 'with_help', label: 'Com ajuda da equipe', points: 1 },
+          { value: 'do_well', label: 'Conduzo bem', points: 2 },
+          { value: 'excellent', label: 'Conduzo com excelência', points: 3 },
+        ],
+      },
+      {
+        id: 'Q14_onboarding',
+        type: 'single',
+        label: 'Como você atua em onboarding e retenção?',
+        options: [
+          { value: 'never', label: 'Ainda não faço isso', points: 0 },
+          { value: 'with_help', label: 'Participo com orientação', points: 1 },
+          { value: 'do_well', label: 'Faço bem', points: 2 },
+          { value: 'excellent', label: 'Faço com muita consistência', points: 3 },
+        ],
+      },
+      {
+        id: 'Q15_front_desk',
+        type: 'single',
+        label: 'Qual é seu nível com recepção, vendas e relacionamento?',
+        options: [
+          { value: 'never', label: 'Não atuo nessa frente', points: 0 },
+          { value: 'with_help', label: 'Consigo com apoio', points: 1 },
+          { value: 'do_well', label: 'Faço bem', points: 2 },
+          { value: 'excellent', label: 'É um ponto forte meu', points: 3 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 5,
+    key: 's5',
+    title: 'Fit Cultural',
+    description: 'A GB Austrália busca professores que representem a marca com humildade, disciplina e espírito de equipe.',
+    maxPoints: 10,
+    icon: 'culture',
+    questions: [
+      {
+        id: 'Q16_hierarchy',
+        type: 'single',
+        label: 'Como você se posiciona frente à hierarquia e protocolos GB?',
+        options: [
+          { value: 'own_style', label: 'Prefiro seguir meu próprio estilo', points: 0 },
+          { value: 'follow_reservations', label: 'Sigo, mas com ressalvas', points: 2 },
+          { value: 'follow_protocols', label: 'Sigo os protocolos com consistência', points: 4 },
+          { value: 'ambassador', label: 'Atuo como embaixador da cultura GB', points: 5 },
+        ],
+      },
+      {
+        id: 'Q17_humility',
+        type: 'multi',
+        label: 'Quais afirmações descrevem você melhor?',
+        maxSelectionsHint: 'Cada opção positiva soma 1 ponto. Marcar conflito zera esta pergunta.',
+        options: [
+          { value: 'accepts_feedback', label: 'Aceito feedback com maturidade', points: 1 },
+          { value: 'respects_all_levels', label: 'Respeito todos os níveis de alunos', points: 1 },
+          { value: 'team_over_ego', label: 'Coloco o time acima do ego', points: 1 },
+          { value: 'had_conflicts', label: 'Já tive conflitos recorrentes no ambiente profissional', points: 0 },
+        ],
+      },
+      {
+        id: 'Q18_relationships',
+        type: 'single',
+        label: 'Como você constrói relacionamento com alunos e equipe?',
+        options: [
+          { value: 'reserved', label: 'Sou mais reservado', points: 0 },
+          { value: 'effort_needed', label: 'Consigo, mas exige esforço consciente', points: 1 },
+          { value: 'natural', label: 'Faço isso naturalmente', points: 2 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 6,
+    key: 's6',
+    title: 'Referências e Consistência',
+    description: 'Credibilidade, histórico e validação interna pesam muito no processo.',
+    maxPoints: 10,
+    icon: 'references',
+    questions: [
+      {
+        id: 'Q19_endorsement',
+        type: 'single',
+        label: 'Qual é o nível de endosso que você tem hoje?',
+        options: [
+          { value: 'none', label: 'Nenhum', points: 0 },
+          { value: 'informal', label: 'Apoio informal', points: 3 },
+          { value: 'formal_professor', label: 'Carta formal de Professor GB', points: 7 },
+          { value: 'formal_master', label: 'Carta formal de Master GB', points: 10 },
+        ],
+      },
+      {
+        id: 'Q20_reference_quality',
+        type: 'single',
+        label: 'Como você avaliaria a qualidade das suas referências?',
+        options: [
+          { value: 'none', label: 'Nenhuma referência', points: 0 },
+          { value: 'personal', label: 'Referências pessoais', points: 1 },
+          { value: 'training_peers', label: 'Colegas de treino', points: 3 },
+          { value: 'professors_managers', label: 'Professores e gestores', points: 5 },
+        ],
+      },
+      {
+        id: 'Q21_conflict_history',
+        type: 'single',
+        label: 'Como está seu histórico profissional recente?',
+        options: [
+          { value: 'significant', label: 'Conflitos significativos', points: -5 },
+          { value: 'minor_resolved', label: 'Questões menores já resolvidas', points: 0 },
+          { value: 'clean', label: 'Histórico limpo e consistente', points: 2 },
+        ],
+      },
+    ],
+  },
+]
